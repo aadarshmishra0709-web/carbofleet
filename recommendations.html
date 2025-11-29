@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CarboFleet | Recommendations</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon">C</div>
+      <div class="logo-text">CarboFleet</div>
+    </div>
+
+    <nav class="nav" id="nav">
+  <a href="home.html">Overview</a>
+  <a href="data-capture.html">Data Capture</a>
+  <a href="data-forging.html">Data Forging</a>
+  <a href="ai-analytics.html">AI Analytics</a>
+  <a href="predictive-planning.html">Predictive Planning</a>
+  <a href="recommendations.html">Recommendations</a>
+  <a href="feedback-reports.html">Feedback & Reports</a>
+  <a href="outcomes-learning.html">Outcomes</a>
+  <a href="dashboard.html">Full Dashboard</a>
+  <a href="index.html" class="nav-cta">Login / Register</a>
+</nav>
+
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+  </div>
+</header>
+
+<section class="section hero">
+  <div class="container">
+    <h1 class="hero-title">Step 5 · Recommendations dashboard</h1>
+    <p class="hero-subtitle">
+      View and prioritise concrete actions generated from CarboFleet analytics and
+      scenario outputs. Demo suggestions only.
+    </p>
+
+    <div class="dashboard-main">
+      <div>
+        <div class="dashboard-cards">
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">New recommendations</div>
+            <div class="dashboard-card-value">14</div>
+            <div class="dashboard-card-sub">Generated in last 24 hours</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">High impact items</div>
+            <div class="dashboard-card-value">5</div>
+            <div class="dashboard-card-sub">Top priority actions</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Completed this week</div>
+            <div class="dashboard-card-value">18</div>
+            <div class="dashboard-card-sub">Marked as implemented</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Avg. response time</div>
+            <div class="dashboard-card-value">2d</div>
+            <div class="dashboard-card-sub">From creation to decision</div>
+          </div>
+        </div>
+
+        <div class="dashboard-table-wrapper">
+          <h2 class="section-title" style="font-size:1.1rem;margin-bottom:0.6rem;">
+            Example recommendations
+          </h2>
+          <table class="dashboard-table">
+            <thead>
+            <tr>
+              <th>Recommendation</th>
+              <th>Type</th>
+              <th>Expected CO₂ impact</th>
+              <th>Status</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td>Move TRK-021 to Route B</td>
+              <td>Route assignment</td>
+              <td>-6%</td>
+              <td>Pending</td>
+            </tr>
+            <tr>
+              <td>Service TRK-032 engine</td>
+              <td>Maintenance</td>
+              <td>-4%</td>
+              <td>In progress</td>
+            </tr>
+            <tr>
+              <td>Apply eco-driving training to depot North</td>
+              <td>Driver coaching</td>
+              <td>-3%</td>
+              <td>Accepted</td>
+            </tr>
+            <tr>
+              <td>Shift 20% loads to off-peak hours</td>
+              <td>Operational</td>
+              <td>-5%</td>
+              <td>Completed</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <p class="auth-title">Recommendations quick view</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Prioritised list</h3>
+            <p>Sort by expected CO₂ impact or operational effort.</p>
+          </div>
+          <div class="card">
+            <h3>Team workflow</h3>
+            <p>Assign actions to depots, teams or roles.</p>
+          </div>
+          <div class="card">
+            <h3>Next step</h3>
+            <p>Track execution and reporting in
+              <a href="feedback-reports.html">Feedback & Reports</a>.
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top:1.2rem;">
+          <a href="feedback-reports.html" class="btn primary full">Go to Step 6 · Feedback & Reports</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> CarboFleet. All rights reserved.</span>
+    <span>Step 5 · Recommendations dashboard view.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

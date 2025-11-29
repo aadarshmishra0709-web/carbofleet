@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CarboFleet | Feedback & Reports</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon">C</div>
+      <div class="logo-text">CarboFleet</div>
+    </div>
+
+    <nav class="nav" id="nav">
+  <a href="home.html">Overview</a>
+  <a href="data-capture.html">Data Capture</a>
+  <a href="data-forging.html">Data Forging</a>
+  <a href="ai-analytics.html">AI Analytics</a>
+  <a href="predictive-planning.html">Predictive Planning</a>
+  <a href="recommendations.html">Recommendations</a>
+  <a href="feedback-reports.html">Feedback & Reports</a>
+  <a href="outcomes-learning.html">Outcomes</a>
+  <a href="dashboard.html">Full Dashboard</a>
+  <a href="index.html" class="nav-cta">Login / Register</a>
+</nav>
+
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+  </div>
+</header>
+
+<section class="section hero">
+  <div class="container">
+    <h1 class="hero-title">Step 6 · Feedback & Reports dashboard</h1>
+    <p class="hero-subtitle">
+      Keep track of which recommendations were accepted, modified or rejected,
+      and how often reports are shared. Demo numbers only.
+    </p>
+
+    <div class="dashboard-main">
+      <div>
+        <div class="dashboard-cards">
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Reports generated this month</div>
+            <div class="dashboard-card-value">23</div>
+            <div class="dashboard-card-sub">Shared with stakeholders</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Recommendations accepted</div>
+            <div class="dashboard-card-value">68%</div>
+            <div class="dashboard-card-sub">Acceptance rate</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Average report rating</div>
+            <div class="dashboard-card-value">4.5</div>
+            <div class="dashboard-card-sub">Out of 5</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Feedback loops closed</div>
+            <div class="dashboard-card-value">31</div>
+            <div class="dashboard-card-sub">Actions with tracked outcome</div>
+          </div>
+        </div>
+
+        <div class="dashboard-table-wrapper">
+          <h2 class="section-title" style="font-size:1.1rem;margin-bottom:0.6rem;">
+            Sample report feedback
+          </h2>
+          <table class="dashboard-table">
+            <thead>
+            <tr>
+              <th>Report</th>
+              <th>Audience</th>
+              <th>Outcome</th>
+              <th>Feedback</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td>Q1 Fleet Emission Summary</td>
+              <td>Leadership</td>
+              <td>Approved new policy</td>
+              <td>Clear visual trendlines.</td>
+            </tr>
+            <tr>
+              <td>Depot North Route Review</td>
+              <td>Depot managers</td>
+              <td>3 recommendations accepted</td>
+              <td>Asked for driver-level view.</td>
+            </tr>
+            <tr>
+              <td>High-emission vehicle list</td>
+              <td>Maintenance</td>
+              <td>Service schedule updated</td>
+              <td>Useful prioritisation.</td>
+            </tr>
+            <tr>
+              <td>Fuel leak anomaly report</td>
+              <td>Operations</td>
+              <td>Route re-assigned</td>
+              <td>Need faster alerts.</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <p class="auth-title">Feedback & Reports quick view</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Shareable outputs</h3>
+            <p>Periodic reports for leadership, operations and sustainability teams.</p>
+          </div>
+          <div class="card">
+            <h3>Feedback capture</h3>
+            <p>Record what happened with each recommendation and report.</p>
+          </div>
+          <div class="card">
+            <h3>Next step</h3>
+            <p>Use these outcomes to fuel
+              <a href="outcomes-learning.html">Outcomes & Learning</a>.
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top:1.2rem;">
+          <a href="outcomes-learning.html" class="btn primary full">Go to Step 7 · Outcomes & Learning</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> CarboFleet. All rights reserved.</span>
+    <span>Step 6 · Feedback & Reports dashboard view.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

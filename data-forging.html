@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CarboFleet | Data Forging</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon">C</div>
+      <div class="logo-text">CarboFleet</div>
+    </div>
+
+    <nav class="nav" id="nav">
+  <a href="home.html">Overview</a>
+  <a href="data-capture.html">Data Capture</a>
+  <a href="data-forging.html">Data Forging</a>
+  <a href="ai-analytics.html">AI Analytics</a>
+  <a href="predictive-planning.html">Predictive Planning</a>
+  <a href="recommendations.html">Recommendations</a>
+  <a href="feedback-reports.html">Feedback & Reports</a>
+  <a href="outcomes-learning.html">Outcomes</a>
+  <a href="dashboard.html">Full Dashboard</a>
+  <a href="index.html" class="nav-cta">Login / Register</a>
+</nav>
+
+
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+  </div>
+</header>
+
+<section class="section hero">
+  <div class="container">
+    <h1 class="hero-title">Step 2 · Data Forging dashboard</h1>
+    <p class="hero-subtitle">
+      Track data cleaning, normalisation and feature engineering before analytics.
+      Demo values only, for presentation.
+    </p>
+
+    <div class="dashboard-main">
+      <div>
+        <div class="dashboard-cards">
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Records ingested today</div>
+            <div class="dashboard-card-value">1.9M</div>
+            <div class="dashboard-card-sub">Raw telemetry rows</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Valid after checks</div>
+            <div class="dashboard-card-value">1.8M</div>
+            <div class="dashboard-card-sub">95% retained</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Feature columns</div>
+            <div class="dashboard-card-value">64</div>
+            <div class="dashboard-card-sub">Engineered for models</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Pipeline latency</div>
+            <div class="dashboard-card-value">6m</div>
+            <div class="dashboard-card-sub">Capture → forged dataset</div>
+          </div>
+        </div>
+
+        <div class="dashboard-table-wrapper">
+          <h2 class="section-title" style="font-size:1.1rem;margin-bottom:0.6rem;">
+            Recent data quality checks
+          </h2>
+          <table class="dashboard-table">
+            <thead>
+            <tr>
+              <th>Check</th>
+              <th>Scope</th>
+              <th>Failure rate</th>
+              <th>Status</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td>Missing GPS coordinates</td>
+              <td>Today</td>
+              <td>0.4%</td>
+              <td>OK</td>
+            </tr>
+            <tr>
+              <td>Out-of-range speed</td>
+              <td>Last 7 days</td>
+              <td>0.2%</td>
+              <td>OK</td>
+            </tr>
+            <tr>
+              <td>Time sync drift</td>
+              <td>All devices</td>
+              <td>2.1%</td>
+              <td>Warning</td>
+            </tr>
+            <tr>
+              <td>Schema mismatch</td>
+              <td>External fuel logs</td>
+              <td>0.0%</td>
+              <td>OK</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <p class="auth-title">Data Forging quick view</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Cleaning & normalisation</h3>
+            <p>Ensure all incoming streams follow a unified schema.</p>
+          </div>
+          <div class="card">
+            <h3>Feature engineering</h3>
+            <p>Derived fields for gradients, idling, stop density and more.</p>
+          </div>
+          <div class="card">
+            <h3>Next step</h3>
+            <p>Use these forged datasets in
+              <a href="ai-analytics.html">AI Analytics</a>.
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top:1.2rem;">
+          <a href="ai-analytics.html" class="btn primary full">Go to Step 3 · AI Analytics</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> CarboFleet. All rights reserved.</span>
+    <span>Step 2 · Data Forging dashboard view.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

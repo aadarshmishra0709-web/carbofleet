@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CarboFleet | Predictive Planning</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon">C</div>
+      <div class="logo-text">CarboFleet</div>
+    </div>
+
+    <nav class="nav" id="nav">
+  <a href="home.html">Overview</a>
+  <a href="data-capture.html">Data Capture</a>
+  <a href="data-forging.html">Data Forging</a>
+  <a href="ai-analytics.html">AI Analytics</a>
+  <a href="predictive-planning.html">Predictive Planning</a>
+  <a href="recommendations.html">Recommendations</a>
+  <a href="feedback-reports.html">Feedback & Reports</a>
+  <a href="outcomes-learning.html">Outcomes</a>
+  <a href="dashboard.html">Full Dashboard</a>
+  <a href="index.html" class="nav-cta">Login / Register</a>
+</nav>
+
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+  </div>
+</header>
+
+<section class="section hero">
+  <div class="container">
+    <h1 class="hero-title">Step 4 · Predictive Planning dashboard</h1>
+    <p class="hero-subtitle">
+      Manage and review “what-if” scenarios for policies, routes and fleet upgrades.
+      All data is mocked for demo use.
+    </p>
+
+    <div class="dashboard-main">
+      <div>
+        <div class="dashboard-cards">
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Active scenarios</div>
+            <div class="dashboard-card-value">6</div>
+            <div class="dashboard-card-sub">Currently queued or running</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Avg. projected CO₂ change</div>
+            <div class="dashboard-card-value">-11%</div>
+            <div class="dashboard-card-sub">Across all active scenarios</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Avg. projected fuel savings</div>
+            <div class="dashboard-card-value">-8%</div>
+            <div class="dashboard-card-sub">Relative to baseline</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Scenario runtime</div>
+            <div class="dashboard-card-value">3m</div>
+            <div class="dashboard-card-sub">Median per run</div>
+          </div>
+        </div>
+
+        <div class="dashboard-table-wrapper">
+          <h2 class="section-title" style="font-size:1.1rem;margin-bottom:0.6rem;">
+            Example scenarios
+          </h2>
+          <table class="dashboard-table">
+            <thead>
+            <tr>
+              <th>Scenario</th>
+              <th>Type</th>
+              <th>Projected CO₂</th>
+              <th>Status</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td>City speed cap 50 km/h</td>
+              <td>Policy</td>
+              <td>-7%</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>New EVs on Ring Loop</td>
+              <td>Fleet upgrade</td>
+              <td>-19%</td>
+              <td>Running</td>
+            </tr>
+            <tr>
+              <td>Alternate port route</td>
+              <td>Routing</td>
+              <td>-5%</td>
+              <td>Queued</td>
+            </tr>
+            <tr>
+              <td>Strict idling rule</td>
+              <td>Policy</td>
+              <td>-9%</td>
+              <td>Completed</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <p class="auth-title">Predictive Planning quick view</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Scenario library</h3>
+            <p>Store and compare scenarios for routes, vehicles and policies.</p>
+          </div>
+          <div class="card">
+            <h3>Impact estimates</h3>
+            <p>See projected changes in emissions and fuel costs.</p>
+          </div>
+          <div class="card">
+            <h3>Next step</h3>
+            <p>Convert scenario results into
+              <a href="recommendations.html">Recommendations</a>.
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top:1.2rem;">
+          <a href="recommendations.html" class="btn primary full">Go to Step 5 · Recommendations</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> CarboFleet. All rights reserved.</span>
+    <span>Step 4 · Predictive Planning dashboard view.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

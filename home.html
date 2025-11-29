@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CarboFleet | Data Capture</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon">C</div>
+      <div class="logo-text">CarboFleet</div>
+    </div>
+
+   <nav class="nav" id="nav">
+  <a href="home.html">Overview</a>
+  <a href="data-capture.html">Data Capture</a>
+  <a href="data-forging.html">Data Forging</a>
+  <a href="ai-analytics.html">AI Analytics</a>
+  <a href="predictive-planning.html">Predictive Planning</a>
+  <a href="recommendations.html">Recommendations</a>
+  <a href="feedback-reports.html">Feedback & Reports</a>
+  <a href="outcomes-learning.html">Outcomes</a>
+  <a href="dashboard.html">Full Dashboard</a>
+  <a href="index.html" class="nav-cta">Login / Register</a>
+</nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+  </div>
+</header>
+
+<section class="section hero">
+  <div class="container">
+    <h1 class="hero-title">Step 1 · Data Capture dashboard</h1>
+    <p class="hero-subtitle">
+      Monitor how raw telemetry is flowing into CarboFleet: OBD-II, GPS, fuel logs
+      and external APIs. All numbers are demo placeholders.
+    </p>
+
+    <div class="dashboard-main">
+      <!-- Left: metric cards + table -->
+      <div>
+        <div class="dashboard-cards">
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Live OBD-II devices</div>
+            <div class="dashboard-card-value">76</div>
+            <div class="dashboard-card-sub">Online out of 80 installed</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">GPS stream health</div>
+            <div class="dashboard-card-value">99%</div>
+            <div class="dashboard-card-sub">Last 24 hours</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Events / minute</div>
+            <div class="dashboard-card-value">1.3k</div>
+            <div class="dashboard-card-sub">Telemetry records ingested</div>
+          </div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-title">Data latency</div>
+            <div class="dashboard-card-value">28s</div>
+            <div class="dashboard-card-sub">Median edge → CarboFleet</div>
+          </div>
+        </div>
+
+        <div class="dashboard-table-wrapper">
+          <h2 class="section-title" style="font-size:1.1rem;margin-bottom:0.6rem;">
+            Sample device status
+          </h2>
+          <table class="dashboard-table">
+            <thead>
+            <tr>
+              <th>Device ID</th>
+              <th>Vehicle</th>
+              <th>Last ping</th>
+              <th>Status</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td>OBD-022</td>
+              <td>TRK-041</td>
+              <td>26s ago</td>
+              <td>Online</td>
+            </tr>
+            <tr>
+              <td>OBD-017</td>
+              <td>TRK-017</td>
+              <td>2m 12s ago</td>
+              <td>Online</td>
+            </tr>
+            <tr>
+              <td>OBD-009</td>
+              <td>TRK-059</td>
+              <td>12m 44s ago</td>
+              <td>Warning</td>
+            </tr>
+            <tr>
+              <td>OBD-004</td>
+              <td>TRK-032</td>
+              <td>1h 03m ago</td>
+              <td>Offline</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Right: small cards & navigation -->
+      <div class="auth-card">
+        <p class="auth-title">Data Capture quick view</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Sources connected</h3>
+            <p>OBD-II, GPS, fuel logs and external APIs (weather, maps).</p>
+          </div>
+          <div class="card">
+            <h3>Next step</h3>
+            <p>View how this raw stream is cleaned in
+              <a href="data-forging.html">Data Forging</a>.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Full dashboard</h3>
+            <p>Combine capture metrics with route KPIs in the
+              <a href="dashboard.html">Dashboard Preview</a>.
+            </p>
+          </div>
+        </div>
+
+        <div style="margin-top:1.2rem;">
+          <a href="data-forging.html" class="btn primary full">Go to Step 2 · Data Forging</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> CarboFleet. All rights reserved.</span>
+    <span>Step 1 · Data Capture dashboard view.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

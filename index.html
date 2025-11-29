@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CarboFleet | Login / Register</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <div class="logo-icon">C</div>
+      <div class="logo-text">CarboFleet</div>
+    </div>
+
+    <nav class="nav" id="nav">
+  <a href="home.html">Overview</a>
+  <a href="data-capture.html">Data Capture</a>
+  <a href="data-forging.html">Data Forging</a>
+  <a href="ai-analytics.html">AI Analytics</a>
+  <a href="predictive-planning.html">Predictive Planning</a>
+  <a href="recommendations.html">Recommendations</a>
+  <a href="feedback-reports.html">Feedback & Reports</a>
+  <a href="outcomes-learning.html">Outcomes</a>
+  <a href="dashboard.html">Full Dashboard</a>
+  <a href="index.html" class="nav-cta">Login / Register</a>
+</nav>
+
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+  </div>
+</header>
+
+<section class="section hero">
+  <div class="container hero-inner">
+    <div>
+      <h1 class="hero-title">Access your CarboFleet dashboard.</h1>
+      <p class="hero-subtitle">
+        Log in if your organisation already uses CarboFleet, or create a new fleet
+        account to start monitoring emissions and fuel performance.
+      </p>
+      <div class="hero-badge">
+        <span class="hero-dot"></span>
+        Secure access · Role-based accounts · Fleet-ready from day one
+      </div>
+    </div>
+
+    <div class="auth-card">
+      <p class="auth-title">Login or register</p>
+
+      <div class="auth-header">
+        <button class="auth-tab active" data-target="loginForm">Login</button>
+        <button class="auth-tab" data-target="registerForm">Register</button>
+      </div>
+
+      <!-- Login -->
+      <form class="auth-form active" id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Work Email</label>
+          <input type="email" id="loginEmail" required placeholder="you@fleetcompany.com" />
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" required placeholder="••••••••" />
+        </div>
+
+        <div class="auth-meta">
+          <span>
+            <input type="checkbox" id="rememberMe" />
+            <label for="rememberMe">Remember me</label>
+          </span>
+          <a href="#!">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn primary full">Log In</button>
+        <p class="auth-note" id="loginNote"></p>
+      </form>
+
+      <!-- Register -->
+      <form class="auth-form" id="registerForm">
+        <div class="form-group">
+          <label for="regName">Full Name</label>
+          <input type="text" id="regName" required placeholder="Fleet manager name" />
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Work Email</label>
+          <input type="email" id="regEmail" required placeholder="you@fleetcompany.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="regCompany">Company / Organisation</label>
+          <input type="text" id="regCompany" placeholder="Fleet company / logistics firm" />
+        </div>
+
+        <div class="form-group">
+          <label for="regFleetSize">Fleet Size</label>
+          <select id="regFleetSize">
+            <option value="">Select fleet size</option>
+            <option value="1-20">1–20 vehicles</option>
+            <option value="21-100">21–100 vehicles</option>
+            <option value="101-500">101–500 vehicles</option>
+            <option value="500+">500+ vehicles</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="regRole">Role</label>
+          <select id="regRole">
+            <option value="">Select role</option>
+            <option value="fleet_manager">Fleet Manager</option>
+            <option value="operations_head">Operations Head</option>
+            <option value="sustainability_lead">Sustainability Lead</option>
+            <option value="analyst">Data / Ops Analyst</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword">Password</label>
+          <input type="password" id="regPassword" required placeholder="Create a password" />
+        </div>
+
+        <div class="form-group">
+          <label for="regPassword2">Confirm Password</label>
+          <input type="password" id="regPassword2" required placeholder="Repeat your password" />
+        </div>
+
+        <button type="submit" class="btn primary full">Create Fleet Account</button>
+        <p class="auth-note" id="regNote"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> CarboFleet. All rights reserved.</span>
+    <span>Secure access to your fleet intelligence.</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
